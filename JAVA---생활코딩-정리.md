@@ -1,7 +1,7 @@
 # 생활코딩 java 내용 정리
 
 ## TODO 목차 삽입. 또는 좌측에 TODO
-[변수](https://github.com/nmplus/nmplus.github.io/wiki/JAVA---%EC%83%9D%ED%99%9C%EC%BD%94%EB%94%A9-%EC%A0%95%EB%A6%AC#%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85)
+[데이터타입](https://github.com/nmplus/nmplus.github.io/wiki/JAVA---%EC%83%9D%ED%99%9C%EC%BD%94%EB%94%A9-%EC%A0%95%EB%A6%AC#%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85)
 ## java 구성
 - 코드 작성 : 컴퓨터가 이해하는 언어로 컴파일 -> 컴파일된 프로그램 실행
 - JDK : 소프트웨어 개발에 필요한 여러 도구들 제공
